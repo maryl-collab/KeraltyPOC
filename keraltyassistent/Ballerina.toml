@@ -1,0 +1,9 @@
+[package]
+org = "maryorg"
+name = "keraltyassistent"
+version = "0.1.0"
+distribution = "2201.14.2"
+title = "KeraltyAssistent"
+
+[build-options]
+sticky = true
