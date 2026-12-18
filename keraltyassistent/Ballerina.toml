@@ -1,9 +1,10 @@
 [package]
-org = "maryorg"
+org = "keraltyia"
 name = "keraltyassistent"
 version = "0.1.0"
 distribution = "2201.14.2"
-title = "KeraltyAssistent"
+title = "Keralty Asistente de IA"
 
 [build-options]
 sticky = true
+observabilityIncluded = true

@@ -11,3 +11,4 @@ generated/
 Config.toml
 **/Config.toml
 **/Config.bal
+trace_enabled.bal
